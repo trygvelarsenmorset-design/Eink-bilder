@@ -1,0 +1,36 @@
+{
+  "locked": true,
+  "generated": "2026-12-26T17:17:59+01:00",
+  "width": 1200,
+  "height": 1600,
+  "format": "spectra6-4bpp",
+  "wake_hours": [
+    1,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "views": [
+    {
+      "id": "plakat",
+      "bin": "plakat.bin",
+      "title": "Plakat",
+      "sha1": "632b723bee91"
+    },
+    {
+      "id": "nrk",
+      "bin": "nrk.bin",
+      "title": "Nyheter",
+      "sha1": "308b56431665"
+    },
+    {
+      "id": "kalender",
+      "bin": "kalender.bin",
+      "title": "Kalender",
+      "sha1": "56853b13a141"
+    }
+  ]
+}

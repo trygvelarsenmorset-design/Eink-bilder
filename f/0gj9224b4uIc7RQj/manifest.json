@@ -1,0 +1,28 @@
+{
+  "locked": true,
+  "generated": "2026-12-26T17:17:14+01:00",
+  "width": 1200,
+  "height": 1600,
+  "format": "spectra6-4bpp",
+  "wake_hours": [
+    1,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "views": [
+    {
+      "id": "kalender",
+      "bin": "kalender.bin",
+      "sha1": "5c8d7dc095f6"
+    },
+    {
+      "id": "vaer",
+      "bin": "vaer.bin",
+      "sha1": "6f6d3d6797df"
+    }
+  ]
+}

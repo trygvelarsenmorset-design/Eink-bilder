@@ -1,0 +1,36 @@
+{
+  "locked": true,
+  "generated": "2026-12-26T17:17:39+01:00",
+  "width": 1200,
+  "height": 1600,
+  "format": "spectra6-4bpp",
+  "wake_hours": [
+    1,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "views": [
+    {
+      "id": "hjem",
+      "bin": "hjem.bin",
+      "title": "Bilder og vær",
+      "sha1": "d5e945685eac"
+    },
+    {
+      "id": "nrk",
+      "bin": "nrk.bin",
+      "title": "Nyheter",
+      "sha1": "059559353cdb"
+    },
+    {
+      "id": "sosknene",
+      "bin": "sosknene.bin",
+      "title": "Rampenisse",
+      "sha1": "bf816bbfe11c"
+    }
+  ]
+}
