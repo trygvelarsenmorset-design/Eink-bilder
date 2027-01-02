@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Rammen min</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p id="melding" role="status" hidden></p>
+
+  <section id="laster"><p>Et øyeblikk …</p></section>
+
+  <section id="inn" hidden>
+    <h1>Rammen min</h1>
+    <p>Skriv passordet du fikk sammen med rammen, så kan du velge hva den skal vise.</p>
+    <form id="passordskjema">
+      <label>Navnet på rammen<input id="rammenavn" autocomplete="username" autocapitalize="none" required></label>
+      <label>Passord<input id="passord" type="password" autocomplete="current-password" required></label>
+      <button class="hoved">Logg inn</button>
+    </form>
+    <button id="google" class="lenke">Logg inn med Google i stedet</button>
+  </section>
+
+  <section id="ingen" hidden>
+    <h1>Fant ingen ramme</h1>
+    <p><b id="ingen-epost"></b> er ikke koblet til en ramme. Logg ut og bruk passordet til rammen, eller be Trygve om hjelp.</p>
+    <button class="ut">Logg ut</button>
+  </section>
+
+  <section id="rediger" hidden>
+    <header>
+      <h1 id="navn"></h1>
+      <button class="ut lenke">Logg ut</button>
+    </header>
+    <label id="velg-ramme" hidden>Ramme<select id="rammevalg"></select></label>
+
+    <h2>Sider</h2>
+    <p>Rammen viser den øverste siden. Hold inne knapp 1, 2 eller 3 på rammen for å bytte mellom de tre første.</p>
+    <ol id="sider"></ol>
+    <div class="rad" id="legg-til">
+      <button data-type="photo">Nytt bilde</button>
+      <button data-type="poster">Bilde med tekst</button>
+      <button data-type="weather">Vær</button>
+    </div>
+
+    <h2>Sted for været</h2>
+    <p>Nå: <b id="sted"></b></p>
+    <form id="stedskjema" class="rad">
+      <input id="stedsok" type="search" aria-label="Søk etter sted" placeholder="Søk etter sted i Norge">
+      <button>Søk</button>
+    </form>
+    <ul id="treff"></ul>
+
+    <footer>
+      <button id="lagre" class="hoved" disabled>Lagre</button>
+      <p id="status">Alt er lagret.</p>
+    </footer>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

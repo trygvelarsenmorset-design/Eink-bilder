@@ -1,0 +1,35 @@
+{
+  "locked": true,
+  "generated": "2027-01-02T17:18:38+01:00",
+  "width": 1200,
+  "height": 1600,
+  "format": "spectra6-4bpp",
+  "wake_hours": [
+    1,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "views": [
+    {
+      "id": "kalender",
+      "bin": "kalender.bin",
+      "sha1": "cba7cfb17234"
+    },
+    {
+      "id": "vaer",
+      "bin": "vaer.bin",
+      "title": "Været",
+      "sha1": "492495cd2d3c"
+    },
+    {
+      "id": "nrk",
+      "bin": "nrk.bin",
+      "title": "Nyheter",
+      "sha1": "014b5498ab1e"
+    }
+  ]
+}
